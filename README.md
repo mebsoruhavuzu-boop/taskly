@@ -11,8 +11,8 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.note.taskly"><img src="https://img.shields.io/badge/Google_Play-Taskly-green?logo=google-play&style=for-the-badge" alt="Google Play"></a>
   <a href="https://taskly-notes.web.app"><img src="https://img.shields.io/badge/Web_App-Live-orange?logo=firebase&style=for-the-badge" alt="Web App"></a>
-  <a href="https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.41"><img src="https://img.shields.io/badge/Windows_&_Linux-v1.0.41-blue?logo=github&style=for-the-badge" alt="Download v1.0.41"></a>
-  <a href="https://taskly-notes.web.app/downloads.html">Download Taskly 1.0.41 — Linux / Arch / Windows</a>
+  <a href="https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.42"><img src="https://img.shields.io/badge/Windows_&_Linux-v1.0.42-blue?logo=github&style=for-the-badge" alt="Download v1.0.42"></a>
+  <a href="https://taskly-notes.web.app/downloads.html">Download Taskly 1.0.42 — Linux / Arch / Windows</a>
 </p>
 
 ---
@@ -29,7 +29,7 @@
 
 ---
 
-## Taskly 1.0.41 — Linux, Windows & Arch Linux
+## Taskly 1.0.42 — Linux, Windows & Arch Linux
 
 Taskly is a Flutter to-do app with 10 languages, with English as the default. Tasks sync across Android, Linux, Windows and the web when signed in with the same Google account. Offline changes merge when the app reconnects.
 
@@ -52,50 +52,50 @@ The recipe downloads the versioned Linux archive from Taskly Firebase Hosting, v
 Alternatively, download the ready-built Arch package from the downloads page and install it with:
 
 ```bash
-sudo pacman -U taskly-bin-1.0.41-1-x86_64.pkg.tar.zst
+sudo pacman -U taskly-bin-1.0.42-1-x86_64.pkg.tar.zst
 ```
 
 ## Ubuntu, Debian and Fedora (x86_64)
 
-Download `taskly_1.0.41-1_amd64.deb` or `taskly-1.0.41-1.x86_64.rpm` from the [downloads page](https://taskly-notes.web.app/downloads.html) or this repository's Releases, then install it with your package manager so dependencies are resolved:
+Download `taskly_1.0.42-1_amd64.deb` or `taskly-1.0.42-1.x86_64.rpm` from the [downloads page](https://taskly-notes.web.app/downloads.html) or this repository's Releases, then install it with your package manager so dependencies are resolved:
 
 ```bash
-sudo apt install ./taskly_1.0.41-1_amd64.deb      # Ubuntu 24.04+, Debian 13+
-sudo dnf install ./taskly-1.0.41-1.x86_64.rpm     # Fedora 39+
+sudo apt install ./taskly_1.0.42-1_amd64.deb      # Ubuntu 24.04+, Debian 13+
+sudo dnf install ./taskly-1.0.42-1.x86_64.rpm     # Fedora 39+
 ```
 
 These packages require glibc 2.38 or newer. Ubuntu 22.04 and Debian 12 are not supported. They are not published in an apt/dnf repository: to update, download the new package and install it the same way.
 
 ## Other Linux distributions (x86_64)
 
-Download `taskly-1.0.41-x86_64.tar.gz` and compare its checksum with the published `SHA256SUMS`. Extract the complete bundle:
+Download `taskly-1.0.42-x86_64.tar.gz` and compare its checksum with the published `SHA256SUMS`. Extract the complete bundle:
 
 ```bash
-mkdir -p taskly-1.0.41
-tar -xzf taskly-1.0.41-x86_64.tar.gz -C taskly-1.0.41
-./taskly-1.0.41/taskly
+mkdir -p taskly-1.0.42
+tar -xzf taskly-1.0.42-x86_64.tar.gz -C taskly-1.0.42
+./taskly-1.0.42/taskly
 ```
 
 Keep `taskly`, `lib/`, and `data/` together. Requires glibc 2.38+. Install GTK 3, the Ayatana AppIndicator runtime, libsecret and GStreamer using your distribution's package manager. Linux reminders require the app to be running; web reminders are not supported.
 
 ## Windows 10 / 11 (x64)
 
-Download `Taskly-Setup-1.0.41.exe` (user-level installer, no administrator privileges required, TR/EN) or `taskly-1.0.41-windows-x64.zip` (portable archive) from [GitHub Releases (v1.0.41)](https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.41) and verify the SHA-256 checksum in PowerShell:
+Download `Taskly-Setup-1.0.42.exe` (user-level installer, no administrator privileges required, TR/EN) or `taskly-1.0.42-windows-x64.zip` (portable archive) from [GitHub Releases (v1.0.42)](https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.42) and verify the SHA-256 checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\Taskly-Setup-1.0.41.exe -Algorithm SHA256
-# abfbd2525322a76817b6bd1d9f61e5ba096b8a4a8712cfa59478b6ce45b0fdf4
+Get-FileHash .\Taskly-Setup-1.0.42.exe -Algorithm SHA256
+# 846756e2fa0331ed16ced714e02a4e9c250632a772ae18cfc2c8ba87d9a71c0c
 
-Get-FileHash .\taskly-1.0.41-windows-x64.zip -Algorithm SHA256
-# 158416d44b26f00f575c7b075d9c4632b9d299c78618155c5447716c6dad3e62
+Get-FileHash .\taskly-1.0.42-windows-x64.zip -Algorithm SHA256
+# fe39e4e407f6ca0b6a74a60fd72aec6004a604a7d1eec03cab5f97f88e5e4fd9
 ```
 
 Because the installer is not code-signed, Windows SmartScreen may show a warning on first launch — choose **More info → Run anyway** (TR: *Ek bilgi → Yine de çalıştır*). Windows reminders require the app to be running (closing the window minimizes Taskly to the system tray).
 
-## 1.0.41 changes
+## 1.0.42 changes
 
-- Less data usage: cloud sync skips the upload entirely when your tasks have not changed.
-- Cloud writes use silent mode, so the server no longer sends the written data back; syncing is faster and battery-friendly.
+- Fixed cloud sync writes: Firebase rejects `print=silent` when combined with the ETag condition (`if-match`), so version 1.0.41 could not upload task changes.
+- Kept conditional writes to protect simultaneous edits; unchanged data still skips uploads.
 
 ## 1.0.40 changes
 
@@ -143,7 +143,7 @@ Because the installer is not code-signed, Windows SmartScreen may show a warning
 - Category options (long-press, the ⋮ button, or a header in the "All" tree) include "Add a task" and "New subcategory".
 - Categories are included in cloud sync and JSON backups.
 - Reliability: changes sync correctly even if the device clock is set back, broken or circular category links are repaired, a failing category merge no longer stops task sync, and category errors are reported to the user.
-- Compatibility: version 1.0.31 and earlier do not recognise custom categories. Update all devices to 1.0.41.
+- Compatibility: version 1.0.31 and earlier do not recognise custom categories. Update all devices to 1.0.42.
 
 The current Linux/Arch binaries are distributed through the downloads page. Only the current and the previous GitHub Release are kept; older releases are removed. The Android store version depends on Google Play review and rollout.
 
@@ -159,6 +159,6 @@ Whenever a new release is prepared, version tags, binaries, build recipes, and t
 
 ## Türkçe kısa bilgi
 
-Güncel Linux (Arch, `.deb`, `.rpm`, `.tar.gz`) ve Windows x64 (`Taskly-Setup-1.0.41.exe` kurulum paketi ve `taskly-1.0.41-windows-x64.zip` taşınabilir arşiv) paketleri yukarıdaki GitHub Releases ve indirme sayfasındadır; DEB ve RPM paketleri Ubuntu 24.04+, Debian 13+ ve Fedora 39+ gerektirir. Bu depo Linux kurulum tarifini ve sürüm dosyalarını içerir; resmî AUR kaydı değildir. Aynı Google hesabıyla Android, Linux, Windows ve web görevleri eşitlenir. Tüm cihazları güncelleyin. Linux ve Windows hatırlatıcıları uygulama açıkken veya sistem tepsisindeyken çalışır; web hatırlatıcıları desteklenmez.
+Güncel Linux (Arch, `.deb`, `.rpm`, `.tar.gz`) ve Windows x64 (`Taskly-Setup-1.0.42.exe` kurulum paketi ve `taskly-1.0.42-windows-x64.zip` taşınabilir arşiv) paketleri yukarıdaki GitHub Releases ve indirme sayfasındadır; DEB ve RPM paketleri Ubuntu 24.04+, Debian 13+ ve Fedora 39+ gerektirir. Bu depo Linux kurulum tarifini ve sürüm dosyalarını içerir; resmî AUR kaydı değildir. Aynı Google hesabıyla Android, Linux, Windows ve web görevleri eşitlenir. Tüm cihazları güncelleyin. Linux ve Windows hatırlatıcıları uygulama açıkken veya sistem tepsisindeyken çalışır; web hatırlatıcıları desteklenmez.
 
-Sürüm 1.0.41 ile bulut eşitlemesi görevler değişmediğinde hiçbir şey yüklemez ve sunucu yazılan veriyi geri göndermez (daha az veri, daha hızlı eşitleme). Sürüm 1.0.40 ile görev düzenlerken eşitleme araya girdiğinde yazılanların kaybolabilmesi giderildi, gereksiz ikinci eşitleme kaldırıldı, alt görev özelliği kaldırılarak ekle/düzenle ekranları sadeleştirildi ve Linux KDE tepsisinde Taskly simgesi düzeltildi. Sürüm 1.0.39 ile Windows x64 masaüstü sürümü eklendi; Linux, Windows ve web sürümleri reklamsızdır. Özel kategoriler 1.0.31 ve öncesinde tanınmaz; tüm cihazları 1.0.41'e güncelleyin.
+Sürüm 1.0.42, 1.0.41’de buluta görev yazılmasını engelleyen Firebase koşullu yazma hatasını giderir. Görevler değişmediğinde gereksiz yükleme yapılmaz; değişiklikler ETag koşuluyla güvenle eşitlenir. Sürüm 1.0.40 ile görev düzenlerken eşitleme araya girdiğinde yazılanların kaybolabilmesi giderildi, gereksiz ikinci eşitleme kaldırıldı, alt görev özelliği kaldırılarak ekle/düzenle ekranları sadeleştirildi ve Linux KDE tepsisinde Taskly simgesi düzeltildi. Sürüm 1.0.39 ile Windows x64 masaüstü sürümü eklendi; Linux, Windows ve web sürümleri reklamsızdır. Özel kategoriler 1.0.31 ve öncesinde tanınmaz; tüm cihazları 1.0.42'e güncelleyin.
