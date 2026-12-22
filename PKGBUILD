@@ -1,7 +1,7 @@
 # Maintainer: Ismail Aslan <ismailaslan7879@gmail.com>
 pkgname=taskly-bin
 pkgver=1.0.43
-pkgrel=1
+pkgrel=2
 pkgdesc="Flutter tabanlı, Android ve Linux arasında Google hesaplı çift yönlü görev senkronizasyonu sağlayan yapılacaklar listesi uygulaması"
 arch=('x86_64')
 url="https://github.com/mebsoruhavuzu-boop/taskly"
@@ -19,7 +19,7 @@ source=(
 )
 
 sha256sums=(
-  '8f6bd758b00312997766a1a327e3316461410a894856a4023bbe86444b5dae18'
+  'e029da408413b3b216421e33ded9164a85bce43eeb85c6f1e8e90fc7ef3fa6cd'
   '2ead1fbc4eae60014b82ebbf725eb8c38ab4c034df408f2f6be5911fa36ce13e'
   'a83767f8fdabc7a4fe028d6076473762ef88fd61f7c9064803b3b530137b94cf'
 )

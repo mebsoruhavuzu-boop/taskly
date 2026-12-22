@@ -52,16 +52,16 @@ The recipe downloads the versioned Linux archive from Taskly Firebase Hosting, v
 Alternatively, download the ready-built Arch package from the downloads page and install it with:
 
 ```bash
-sudo pacman -U taskly-bin-1.0.43-1-x86_64.pkg.tar.zst
+sudo pacman -U taskly-bin-1.0.43-2-x86_64.pkg.tar.zst
 ```
 
 ## Ubuntu, Debian and Fedora (x86_64)
 
-Download `taskly_1.0.43-1_amd64.deb` or `taskly-1.0.43-1.x86_64.rpm` from the [downloads page](https://taskly-notes.web.app/downloads.html) or this repository's Releases, then install it with your package manager so dependencies are resolved:
+Download `taskly_1.0.43-2_amd64.deb` or `taskly-1.0.43-2.x86_64.rpm` from the [downloads page](https://taskly-notes.web.app/downloads.html) or this repository's Releases, then install it with your package manager so dependencies are resolved:
 
 ```bash
-sudo apt install ./taskly_1.0.43-1_amd64.deb      # Ubuntu 24.04+, Debian 13+
-sudo dnf install ./taskly-1.0.43-1.x86_64.rpm     # Fedora 39+
+sudo apt install ./taskly_1.0.43-2_amd64.deb      # Ubuntu 24.04+, Debian 13+
+sudo dnf install ./taskly-1.0.43-2.x86_64.rpm     # Fedora 39+
 ```
 
 These packages require glibc 2.38 or newer. Ubuntu 22.04 and Debian 12 are not supported. They are not published in an apt/dnf repository: to update, download the new package and install it the same way.
@@ -94,6 +94,7 @@ Because the installer is not code-signed, Windows SmartScreen may show a warning
 
 ## 1.0.43 changes
 
+- **Linux 1.0.43-2:** Compact `720×760` startup window (no empty side margins) with a `420×520` minimum size, and full-width adaptive layout when resized or maximized on Linux desktop.
 - Added inline visual tables in Add & Edit Task: insert a table directly from the formatting bar, edit cells inline with full Bold/Italic/Strikethrough and clipboard support, add/remove rows (1–15) and columns (1–6), or delete the table.
 - Expanded task cards render clean bordered tables, with a draggable horizontal scrollbar for wide tables on desktop and web; collapsed cards, calendar, notifications, search, and the Android home widget show clean summaries without raw Markdown separators.
 - Tables are stored as standard GFM Markdown inside the existing task title field for full cloud sync, JSON backup, and backward compatibility with older versions.
@@ -167,4 +168,4 @@ Whenever a new release is prepared, version tags, binaries, build recipes, and t
 
 Güncel Linux (Arch, `.deb`, `.rpm`, `.tar.gz`) ve Windows x64 (`Taskly-Setup-1.0.43.exe` kurulum paketi ve `taskly-1.0.43-windows-x64.zip` taşınabilir arşiv) paketleri yukarıdaki GitHub Releases ve indirme sayfasındadır; DEB ve RPM paketleri Ubuntu 24.04+, Debian 13+ ve Fedora 39+ gerektirir. Bu depo Linux kurulum tarifini ve sürüm dosyalarını içerir; resmî AUR kaydı değildir. Aynı Google hesabıyla Android, Linux, Windows ve web görevleri eşitlenir. Tüm cihazları güncelleyin. Linux ve Windows hatırlatıcıları uygulama açıkken veya sistem tepsisindeyken çalışır; web hatırlatıcıları desteklenmez.
 
-Sürüm 1.0.43, görev ekleme ve düzenleme ekranına satır içi görsel tablo özelliği ekler: biçim çubuğundan tablo ekleyip hücreleri doğrudan düzenleyebilir, satır/sütun artırıp azaltabilirsiniz; görev kartları genişletildiğinde çizgili tablo ve masaüstü/web’de yatay kaydırma çubuğu gösterilir. Sürüm 1.0.42, 1.0.41’de buluta görev yazılmasını engelleyen Firebase koşullu yazma hatasını giderir. Görevler değişmediğinde gereksiz yükleme yapılmaz; değişiklikler ETag koşuluyla güvenle eşitlenir. Sürüm 1.0.40 ile görev düzenlerken eşitleme araya girdiğinde yazılanların kaybolabilmesi giderildi, gereksiz ikinci eşitleme kaldırıldı, alt görev özelliği kaldırılarak ekle/düzenle ekranları sadeleştirildi ve Linux KDE tepsisinde Taskly simgesi düzeltildi. Sürüm 1.0.39 ile Windows x64 masaüstü sürümü eklendi; Linux, Windows ve web sürümleri reklamsızdır. Özel kategoriler 1.0.31 ve öncesinde tanınmaz; tüm cihazları 1.0.43'e güncelleyin.
+Sürüm 1.0.43 (Linux `1.0.43-2`: açılışta gereksiz yan boşluk bırakmayan `720×760` pencere ve büyütülünce tam genişlik düzeni), görev ekleme ve düzenleme ekranına satır içi görsel tablo özelliği ekler: biçim çubuğundan tablo ekleyip hücreleri doğrudan düzenleyebilir, satır/sütun artırıp azaltabilirsiniz; görev kartları genişletildiğinde çizgili tablo ve masaüstü/web’de yatay kaydırma çubuğu gösterilir. Sürüm 1.0.42, 1.0.41’de buluta görev yazılmasını engelleyen Firebase koşullu yazma hatasını giderir. Görevler değişmediğinde gereksiz yükleme yapılmaz; değişiklikler ETag koşuluyla güvenle eşitlenir. Sürüm 1.0.40 ile görev düzenlerken eşitleme araya girdiğinde yazılanların kaybolabilmesi giderildi, gereksiz ikinci eşitleme kaldırıldı, alt görev özelliği kaldırılarak ekle/düzenle ekranları sadeleştirildi ve Linux KDE tepsisinde Taskly simgesi düzeltildi. Sürüm 1.0.39 ile Windows x64 masaüstü sürümü eklendi; Linux, Windows ve web sürümleri reklamsızdır. Özel kategoriler 1.0.31 ve öncesinde tanınmaz; tüm cihazları 1.0.43'e güncelleyin.
