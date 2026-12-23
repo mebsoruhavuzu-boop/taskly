@@ -53,7 +53,7 @@ parts:
   license-file:
     plugin: dump
     source: .
-    stage:
-      - LICENSE
     organize:
       LICENSE: usr/share/doc/taskly-notes/LICENSE
+    stage:
+      - usr/share/doc/taskly-notes/LICENSE
