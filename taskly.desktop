@@ -2,11 +2,12 @@
 Version=1.0
 Type=Application
 Name=Taskly
-GenericName=Görev Yöneticisi
+GenericName=Task Manager
+GenericName[tr]=Görev Yöneticisi
 Comment=Taskly To-Do List with Cloud Sync
 Exec=/usr/bin/taskly
 Icon=taskly
 Terminal=false
 Categories=Utility;Office;ProjectManagement;
 StartupWMClass=com.example.taskly
-Keywords=task;todo;gorev;taskly;
+Keywords=task;todo;notes;tables;sync;taskly;

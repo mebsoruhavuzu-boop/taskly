@@ -1,11 +1,11 @@
-# Maintainer: Ismail Aslan <ismailaslan7879@gmail.com>
+# Maintainer: Ismail Aslan <noticelinux@gmail.com>
 pkgname=taskly-bin
 pkgver=1.0.43
 pkgrel=2
-pkgdesc="Flutter tabanlı, Android ve Linux arasında Google hesaplı çift yönlü görev senkronizasyonu sağlayan yapılacaklar listesi uygulaması"
+pkgdesc="Offline-first tasks, notes & visual tables synced across Linux, Android & Web"
 arch=('x86_64')
 url="https://github.com/mebsoruhavuzu-boop/taskly"
-license=('MIT')
+license=('LicenseRef-Proprietary')
 depends=('gtk3' 'glib2' 'libepoxy' 'libayatana-appindicator' 'libdbusmenu-glib' 'libsecret' 'gstreamer' 'gst-plugins-base-libs' 'gst-plugins-good' 'libglvnd')
 provides=('taskly')
 conflicts=('taskly')
@@ -16,12 +16,14 @@ source=(
   "taskly-${pkgver}-x86_64.tar.gz::https://taskly-notes.web.app/downloads/taskly-${pkgver}-x86_64.tar.gz"
   "taskly.desktop"
   "taskly.png"
+  "LICENSE"
 )
 
 sha256sums=(
   'e029da408413b3b216421e33ded9164a85bce43eeb85c6f1e8e90fc7ef3fa6cd'
-  '2ead1fbc4eae60014b82ebbf725eb8c38ab4c034df408f2f6be5911fa36ce13e'
+  '14bd92127ee5192cfef6a4d5afd3d3d96a0b1d840c565f3460e2860f8b820372'
   'a83767f8fdabc7a4fe028d6076473762ef88fd61f7c9064803b3b530137b94cf'
+  '9754bfdb283f958b8041fa66b06626b5abcc46fd119cc539e6e19ae6333e2d9e'
 )
 
 package() {
@@ -40,4 +42,7 @@ package() {
 
   # Uygulama ikonu
   install -Dm644 "${srcdir}/taskly.png" "${pkgdir}/usr/share/icons/hicolor/256x256/apps/taskly.png"
+
+  # Lisans dosyası
+  install -Dm644 "${srcdir}/LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
 }
