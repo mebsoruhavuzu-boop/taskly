@@ -1,0 +1,52 @@
+name: Build Snap (taskly-notes)
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish built snap to Snap Store (requires SNAPCRAFT_STORE_CREDENTIALS secret)"
+        type: boolean
+        default: false
+      release_channel:
+        description: "Target Snap Store channel when publish=true"
+        type: choice
+        options:
+          - edge
+          - beta
+          - candidate
+          - stable
+        default: edge
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Snap
+        id: snapcraft
+        uses: snapcore/action-build@v1
+        with:
+          snapcraft-channel: 8.x/stable
+
+      - name: Inspect built snap
+        run: |
+          ls -lh "${{ steps.snapcraft.outputs.snap }}"
+          sha256sum "${{ steps.snapcraft.outputs.snap }}"
+
+      - name: Upload snap artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: taskly-notes-snap-amd64
+          path: ${{ steps.snapcraft.outputs.snap }}
+          retention-days: 7
+
+      - name: Publish to Snap Store (optional)
+        if: ${{ inputs.publish == true && secrets.SNAPCRAFT_STORE_CREDENTIALS != '' }}
+        uses: snapcore/action-publish@v1
+        env:
+          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
+        with:
+          snap: ${{ steps.snapcraft.outputs.snap }}
+          release: ${{ inputs.release_channel }}
