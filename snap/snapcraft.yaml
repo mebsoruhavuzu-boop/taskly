@@ -1,0 +1,59 @@
+name: taskly-notes
+base: core24
+version: '1.0.43'
+title: Taskly Notes
+summary: Offline-first tasks, rich notes & visual tables with free sync
+description: |
+  Taskly Notes is a fast, offline-first to-do list and notes application built
+  natively with Flutter. Create structured checklists with inline visual tables,
+  formatting, reminders, and custom categories — synced across Linux, Windows,
+  Android, and Web with your Google account and zero monthly subscriptions.
+
+  Desktop and web are free and ad-free. Offline edits merge automatically when
+  you reconnect, and credentials are stored in the native OS keyring via
+  libsecret.
+license: Proprietary
+website: https://taskly-notes.web.app/
+contact: mailto:noticelinux@gmail.com
+issues: https://github.com/mebsoruhavuzu-boop/taskly/issues
+source-code: https://github.com/mebsoruhavuzu-boop/taskly
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+    build-on: [amd64]
+    build-for: [amd64]
+
+apps:
+  taskly-notes:
+    command: opt/taskly/taskly
+    extensions: [gnome]
+    plugs:
+      - network
+      - password-manager-service
+      - audio-playback
+
+parts:
+  taskly:
+    plugin: dump
+    source: https://taskly-notes.web.app/downloads/taskly-1.0.43-x86_64.tar.gz
+    source-checksum: sha256/e029da408413b3b216421e33ded9164a85bce43eeb85c6f1e8e90fc7ef3fa6cd
+    organize:
+      taskly: opt/taskly/taskly
+      data: opt/taskly/data
+      lib: opt/taskly/lib
+    stage-packages:
+      - libayatana-appindicator3-1
+      - libsecret-1-0
+      - libepoxy0
+      - gstreamer1.0-plugins-base
+      - gstreamer1.0-plugins-good
+
+  license-file:
+    plugin: dump
+    source: .
+    stage:
+      - LICENSE
+    organize:
+      LICENSE: usr/share/doc/taskly-notes/LICENSE

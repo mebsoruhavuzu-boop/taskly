@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Taskly Notes
+GenericName=Task Manager
+GenericName[tr]=Görev Yöneticisi
+Comment=Offline-first tasks, rich notes and visual tables with free cloud sync
+Exec=taskly-notes
+Icon=${SNAP}/meta/gui/icon.png
+Terminal=false
+Categories=Utility;Office;ProjectManagement;
+StartupWMClass=com.example.taskly
+Keywords=task;todo;notes;tables;sync;taskly;
