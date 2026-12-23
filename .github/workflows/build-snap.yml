@@ -42,8 +42,21 @@ jobs:
           path: ${{ steps.snapcraft.outputs.snap }}
           retention-days: 7
 
+      - name: Check Snap Store credentials
+        id: creds
+        if: ${{ inputs.publish == true }}
+        env:
+          SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
+        run: |
+          if [ -n "$SNAPCRAFT_STORE_CREDENTIALS" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::SNAPCRAFT_STORE_CREDENTIALS secret is not configured; skipping publish."
+          fi
+
       - name: Publish to Snap Store (optional)
-        if: ${{ inputs.publish == true && secrets.SNAPCRAFT_STORE_CREDENTIALS != '' }}
+        if: ${{ inputs.publish == true && steps.creds.outputs.available == 'true' }}
         uses: snapcore/action-publish@v1
         env:
           SNAPCRAFT_STORE_CREDENTIALS: ${{ secrets.SNAPCRAFT_STORE_CREDENTIALS }}
