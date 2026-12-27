@@ -1,6 +1,6 @@
 name: taskly-notes
 base: core24
-version: '1.0.43'
+version: '1.0.44'
 title: Taskly Notes
 summary: Offline-first tasks, rich notes & visual tables with free sync
 description: |
@@ -37,8 +37,8 @@ apps:
 parts:
   taskly:
     plugin: dump
-    source: https://taskly-notes.web.app/downloads/taskly-1.0.43-x86_64.tar.gz
-    source-checksum: sha256/e029da408413b3b216421e33ded9164a85bce43eeb85c6f1e8e90fc7ef3fa6cd
+    source: https://taskly-notes.web.app/downloads/taskly-1.0.44-x86_64.tar.gz
+    source-checksum: sha256/c2c9988c214c97b650d3681c88bda12c438e8a0feef1b89e9926b5c237ad3a0c
     organize:
       taskly: opt/taskly/taskly
       data: opt/taskly/data
