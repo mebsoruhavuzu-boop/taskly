@@ -10,7 +10,7 @@ jobs:
   build-flatpak:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-48
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-51
       options: --privileged
 
     steps:
@@ -24,7 +24,7 @@ jobs:
         with:
           bundle: io.github.mebsoruhavuzu_boop.Taskly.flatpak
           manifest-path: flatpak/io.github.mebsoruhavuzu_boop.Taskly.yml
-          cache-key: flatpak-builder-gnome48-${{ github.sha }}
+          cache-key: flatpak-builder-gnome51-${{ github.sha }}
           arch: x86_64
           run-tests: false
 
