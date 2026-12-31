@@ -11,10 +11,12 @@ Copyright (c) 2026 Ismail Aslan / Notice Linux. All rights reserved.
 
 2. Redistribution
    Official, unmodified binary packages and packaging scripts (such as the Arch
-   Linux PKGBUILD, .deb, .rpm, and tar.gz archives) may be redistributed and
-   referenced through official package repositories (including the Arch User
-   Repository, Snap Store, and similar distribution channels), provided that
-   the binaries are not modified and this license notice is retained.
+   Linux PKGBUILD, .deb, .rpm, and tar.gz archives, as well as Windows
+   installers and portable ZIP archives) may be redistributed and referenced
+   through official package repositories and stores (including the Arch User
+   Repository, Snap Store, Flathub, Microsoft Store, WinGet, Scoop, and similar
+   distribution channels), provided that the binaries are not modified and this
+   license notice is retained.
 
 3. Restrictions
    The source code of Taskly is proprietary and is not released under an

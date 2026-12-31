@@ -99,6 +99,13 @@ Install via the official **Windows Package Manager (WinGet)** listing (`Taskly.T
 winget install Taskly.Taskly
 ```
 
+Or install via **Scoop** (portable bucket hosted in this repository):
+
+```powershell
+scoop bucket add taskly https://github.com/mebsoruhavuzu-boop/taskly
+scoop install taskly/taskly
+```
+
 Alternatively, download `Taskly-Setup-1.0.45.exe` (user-level installer, no administrator privileges required, TR/EN) or `taskly-1.0.45-windows-x64.zip` (portable archive) from [GitHub Releases (v1.0.45)](https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.45) and verify the SHA-256 checksum in PowerShell:
 
 ```powershell

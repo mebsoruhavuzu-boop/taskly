@@ -1,0 +1,39 @@
+name: Build Flatpak (Taskly)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-flatpak:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-48
+      options: --privileged
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Build Flatpak bundle
+        uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: io.github.mebsoruhavuzu_boop.Taskly.flatpak
+          manifest-path: flatpak/io.github.mebsoruhavuzu_boop.Taskly.yml
+          cache-key: flatpak-builder-gnome48-${{ github.sha }}
+          arch: x86_64
+          run-tests: false
+
+      - name: Run flatpak-builder-lint (manifest & repo)
+        continue-on-error: false
+        run: |
+          if command -v flatpak-builder-lint >/dev/null 2>&1; then
+            flatpak-builder-lint manifest flatpak/io.github.mebsoruhavuzu_boop.Taskly.yml
+            flatpak-builder-lint repo repo
+          else
+            echo "::warning::flatpak-builder-lint not installed in this container"
+          fi
