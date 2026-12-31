@@ -1,6 +1,6 @@
 # Maintainer: Ismail Aslan <noticelinux@gmail.com>
 pkgname=taskly-bin
-pkgver=1.0.45
+pkgver=1.0.46
 pkgrel=2
 pkgdesc="Offline-first tasks, notes & visual tables synced across Linux, Android & Web"
 arch=('x86_64')
@@ -20,10 +20,10 @@ source=(
 )
 
 sha256sums=(
-  'ce346a8a8d013bdcbecdf6c227be74e6a687b83cddc049e5c0e800f780cbfd0f'
+  '554abc58d6a0113764b7444e2ea1ab39c94985def617e2a6a414338fcbded394'
   '14bd92127ee5192cfef6a4d5afd3d3d96a0b1d840c565f3460e2860f8b820372'
   'a83767f8fdabc7a4fe028d6076473762ef88fd61f7c9064803b3b530137b94cf'
-  '9754bfdb283f958b8041fa66b06626b5abcc46fd119cc539e6e19ae6333e2d9e'
+  '74df50a21741d6f4a150b1129dccd2a42348ea8aae5b9ce4acf217fcbc82c3aa'
 )
 
 package() {

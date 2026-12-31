@@ -1,5 +1,5 @@
 {
-  "version": "1.0.45",
+  "version": "1.0.46",
   "description": "Offline-first tasks, rich-text notes, and inline visual tables with free cloud sync across Windows, Linux, Android, and Web (100% ad-free on desktop)",
   "homepage": "https://taskly-notes.web.app/",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mebsoruhavuzu-boop/taskly/releases/download/v1.0.45/taskly-1.0.45-windows-x64.zip",
-      "hash": "1f92276062ce2c34ad37136e7d019381a3297b2fbf07cbe23ed169fef2bab287"
+      "url": "https://github.com/mebsoruhavuzu-boop/taskly/releases/download/v1.0.46/taskly-1.0.46-windows-x64.zip",
+      "hash": "e0d7fb7c1326155df41653c9bc91ae8b9325b4a25f2c90dd05be33b76e6ba6e9"
     }
   },
   "bin": "taskly.exe",

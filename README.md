@@ -14,8 +14,8 @@
   <a href="https://snapcraft.io/taskly-notes"><img src="https://img.shields.io/badge/Snap_Store-taskly--notes-82BEA0?logo=snapcraft&style=for-the-badge" alt="Snap Store"></a>
   <a href="https://github.com/microsoft/winget-pkgs/pull/517468"><img src="https://img.shields.io/badge/WinGet-Taskly.Taskly-0078D4?logo=windows&style=for-the-badge" alt="WinGet"></a>
   <a href="https://taskly-notes.web.app"><img src="https://img.shields.io/badge/Web_App-Live-orange?logo=firebase&style=for-the-badge" alt="Web App"></a>
-  <a href="https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.45"><img src="https://img.shields.io/badge/Windows_&_Linux-v1.0.45-blue?logo=github&style=for-the-badge" alt="Download v1.0.45"></a>
-  <a href="https://taskly-notes.web.app/downloads.html">Download Taskly 1.0.45 — Linux / Arch / Windows</a>
+  <a href="https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.46"><img src="https://img.shields.io/badge/Windows_&_Linux-v1.0.46-blue?logo=github&style=for-the-badge" alt="Download v1.0.46"></a>
+  <a href="https://taskly-notes.web.app/downloads.html">Download Taskly 1.0.46 — Linux / Arch / Windows</a>
 </p>
 
 ---
@@ -32,7 +32,7 @@
 
 ---
 
-## Taskly 1.0.45 — Linux, Windows & Arch Linux
+## Taskly 1.0.46 — Linux, Windows & Arch Linux
 
 Taskly is a Flutter to-do app with 10 languages, with English as the default. Tasks sync across Android, Linux, Windows and the web when signed in with the same Google account. Offline changes merge when the app reconnects.
 
@@ -42,7 +42,7 @@ Taskly is a Flutter to-do app with 10 languages, with English as the default. Ta
 
 ## Snap Store installation (Ubuntu, Debian, Fedora, Arch, etc.)
 
-Taskly (`1.0.45`) is available globally on the Snap Store (`core24`, strict confinement, automatic updates):
+Taskly (`1.0.46`) is available globally on the Snap Store (`core24`, strict confinement, automatic updates):
 
 ```bash
 sudo snap install taskly-notes
@@ -65,28 +65,28 @@ The recipe downloads the versioned Linux archive from Taskly Firebase Hosting, v
 Alternatively, download the ready-built Arch package from the downloads page and install it with:
 
 ```bash
-sudo pacman -U taskly-bin-1.0.45-2-x86_64.pkg.tar.zst
+sudo pacman -U taskly-bin-1.0.46-2-x86_64.pkg.tar.zst
 ```
 
 ## Ubuntu, Debian and Fedora (x86_64)
 
-Download `taskly_1.0.45-2_amd64.deb` or `taskly-1.0.45-2.x86_64.rpm` from the [downloads page](https://taskly-notes.web.app/downloads.html) or this repository's Releases, then install it with your package manager so dependencies are resolved:
+Download `taskly_1.0.46-2_amd64.deb` or `taskly-1.0.46-2.x86_64.rpm` from the [downloads page](https://taskly-notes.web.app/downloads.html) or this repository's Releases, then install it with your package manager so dependencies are resolved:
 
 ```bash
-sudo apt install ./taskly_1.0.45-2_amd64.deb      # Ubuntu 24.04+, Debian 13+
-sudo dnf install ./taskly-1.0.45-2.x86_64.rpm     # Fedora 39+
+sudo apt install ./taskly_1.0.46-2_amd64.deb      # Ubuntu 24.04+, Debian 13+
+sudo dnf install ./taskly-1.0.46-2.x86_64.rpm     # Fedora 39+
 ```
 
 These packages require glibc 2.38 or newer. Ubuntu 22.04 and Debian 12 are not supported. They are not published in an apt/dnf repository: to update, download the new package and install it the same way.
 
 ## Other Linux distributions (x86_64)
 
-Download `taskly-1.0.45-x86_64.tar.gz` and compare its checksum with the published `SHA256SUMS`. Extract the complete bundle:
+Download `taskly-1.0.46-x86_64.tar.gz` and compare its checksum with the published `SHA256SUMS`. Extract the complete bundle:
 
 ```bash
-mkdir -p taskly-1.0.45
-tar -xzf taskly-1.0.45-x86_64.tar.gz -C taskly-1.0.45
-./taskly-1.0.45/taskly
+mkdir -p taskly-1.0.46
+tar -xzf taskly-1.0.46-x86_64.tar.gz -C taskly-1.0.46
+./taskly-1.0.46/taskly
 ```
 
 Keep `taskly`, `lib/`, and `data/` together. Requires glibc 2.38+. Install GTK 3, the Ayatana AppIndicator runtime, libsecret and GStreamer using your distribution's package manager. Linux reminders require the app to be running; web reminders are not supported.
@@ -106,17 +106,28 @@ scoop bucket add taskly https://github.com/mebsoruhavuzu-boop/taskly
 scoop install taskly/taskly
 ```
 
-Alternatively, download `Taskly-Setup-1.0.45.exe` (user-level installer, no administrator privileges required, TR/EN) or `taskly-1.0.45-windows-x64.zip` (portable archive) from [GitHub Releases (v1.0.45)](https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.45) and verify the SHA-256 checksum in PowerShell:
+Alternatively, download `Taskly-Setup-1.0.46.exe` (user-level installer, no administrator privileges required, TR/EN) or `taskly-1.0.46-windows-x64.zip` (portable archive) from [GitHub Releases (v1.0.46)](https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.46) and verify the SHA-256 checksum in PowerShell:
 
 ```powershell
-Get-FileHash .\Taskly-Setup-1.0.45.exe -Algorithm SHA256
-# ce7b2d644557d27ed2f5e6be879abf0eaee42184eca0f27f14d0299daa3aa6fc
+Get-FileHash .\Taskly-Setup-1.0.46.exe -Algorithm SHA256
+# f5dd0776a6099918774ebe1365bb2349df75971812710be3ba375d10b8a97969
 
-Get-FileHash .\taskly-1.0.45-windows-x64.zip -Algorithm SHA256
-# 1f92276062ce2c34ad37136e7d019381a3297b2fbf07cbe23ed169fef2bab287
+Get-FileHash .\taskly-1.0.46-windows-x64.zip -Algorithm SHA256
+# e0d7fb7c1326155df41653c9bc91ae8b9325b4a25f2c90dd05be33b76e6ba6e9
 ```
 
 Because the installer is not code-signed, Windows SmartScreen may show a warning on first launch — choose **More info → Run anyway** (TR: *Ek bilgi → Yine de çalıştır*). Windows reminders require the app to be running (closing the window minimizes Taskly to the system tray).
+
+## 1.0.46 changes
+
+- **Android & Cross-Platform:** Added 3 ready-to-use inline visual table templates (Weekly Plan, Budget, Checklist) in 10 languages, Android Share Target (`ACTION_SEND` `text/plain` to create tasks directly from any app), improved inline native ad placement in task lists, and privacy-friendly analytics for funnel tracking.
+- **Desktop & Web:** Added a one-time, dismissible Android companion QR prompt after first successful cloud sync (with UTM tracking).
+- **Windows:** Available via WinGet, Scoop (`scoop bucket add taskly https://github.com/mebsoruhavuzu-boop/taskly`), Setup `.exe`, and portable ZIP (with MSVC runtime DLLs 3/3).
+- **Linux checksums (1.0.46-2):**
+  - `taskly-1.0.46-x86_64.tar.gz`: `554abc58d6a0113764b7444e2ea1ab39c94985def617e2a6a414338fcbded394`
+  - `taskly-bin-1.0.46-2-x86_64.pkg.tar.zst`: `dfb0816f6a1232e975d5f8790ef355de1a0422c107931ec7bff2c037fbe38312`
+  - `taskly_1.0.46-2_amd64.deb`: `d5919a9b1d5862a46f855e048621b08577345e701b52e24c09c1a3600a19f47a`
+  - `taskly-1.0.46-2.x86_64.rpm`: `98e778fbbe62e71d98b24209f680fd4cb176be46fe5b87fee3aa9087e129fb6d`
 
 ## 1.0.45 changes
 

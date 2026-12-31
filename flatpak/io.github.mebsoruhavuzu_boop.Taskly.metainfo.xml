@@ -42,6 +42,11 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.0.46" date="2026-12-31">
+      <description>
+        <p>Added 3 inline visual table templates (Weekly Plan, Budget, Checklist), desktop first-sync Android QR funnel, and analytics.</p>
+      </description>
+    </release>
     <release version="1.0.45" date="2026-12-31">
       <description>
         <p>Synced with 1.0.45 cross-platform release alongside official WinGet and Snap Store listings.</p>
