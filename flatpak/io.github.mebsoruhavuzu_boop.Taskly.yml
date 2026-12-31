@@ -32,8 +32,8 @@ modules:
         only-arches:
           - x86_64
         strip-components: 0
-        url: https://github.com/mebsoruhavuzu-boop/taskly/releases/download/v1.0.46/taskly-1.0.46-x86_64.tar.gz
-        sha256: 554abc58d6a0113764b7444e2ea1ab39c94985def617e2a6a414338fcbded394
+        url: https://github.com/mebsoruhavuzu-boop/taskly/releases/download/v1.0.46/taskly-1.0.46-flatpak-x86_64.tar.gz
+        sha256: cd47796088088da9db5b882484d1d649dc193399579a9aa2581e1c7fee493689
       - type: file
         path: io.github.mebsoruhavuzu_boop.Taskly.desktop
       - type: file

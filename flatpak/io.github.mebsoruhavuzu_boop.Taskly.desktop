@@ -9,5 +9,5 @@ Exec=taskly
 Icon=io.github.mebsoruhavuzu_boop.Taskly
 Terminal=false
 Categories=Office;ProjectManagement;
-StartupWMClass=com.example.taskly
+StartupWMClass=io.github.mebsoruhavuzu_boop.Taskly
 Keywords=task;todo;notes;tables;sync;
