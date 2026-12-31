@@ -10,9 +10,10 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.note.taskly&amp;referrer=utm_source%3Dgithub_readme%26utm_medium%3Dreferral"><img src="https://img.shields.io/badge/Google_Play-Taskly-green?logo=google-play&style=for-the-badge" alt="Google Play"></a>
+  <a href="https://apps.microsoft.com/detail/9NZDLMGF9KPC"><img src="https://img.shields.io/badge/Microsoft_Store-Taskly_Notes-0078D4?logo=microsoft&style=for-the-badge" alt="Microsoft Store"></a>
   <a href="https://www.youtube.com/watch?v=dUhbyYuGqTA"><img src="https://img.shields.io/badge/Demo_Video-28s-red?logo=youtube&style=for-the-badge" alt="28s Demo Video"></a>
   <a href="https://snapcraft.io/taskly-notes"><img src="https://img.shields.io/badge/Snap_Store-taskly--notes-82BEA0?logo=snapcraft&style=for-the-badge" alt="Snap Store"></a>
-  <a href="https://github.com/microsoft/winget-pkgs/pull/517468"><img src="https://img.shields.io/badge/WinGet-Taskly.Taskly-0078D4?logo=windows&style=for-the-badge" alt="WinGet"></a>
+  <a href="https://github.com/microsoft/winget-pkgs/pull/523181"><img src="https://img.shields.io/badge/WinGet-Taskly.Taskly_1.0.46-0078D4?logo=windows&style=for-the-badge" alt="WinGet"></a>
   <a href="https://taskly-notes.web.app"><img src="https://img.shields.io/badge/Web_App-Live-orange?logo=firebase&style=for-the-badge" alt="Web App"></a>
   <a href="https://github.com/mebsoruhavuzu-boop/taskly/releases/tag/v1.0.46"><img src="https://img.shields.io/badge/Windows_&_Linux-v1.0.46-blue?logo=github&style=for-the-badge" alt="Download v1.0.46"></a>
   <a href="https://taskly-notes.web.app/downloads.html">Download Taskly 1.0.46 — Linux / Arch / Windows</a>
@@ -38,7 +39,7 @@ Taskly is a Flutter to-do app with 10 languages, with English as the default. Ta
 
 **Current downloads:** [taskly-notes.web.app/downloads.html](https://taskly-notes.web.app/downloads.html)
 
-[Web app](https://taskly-notes.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.note.taskly&referrer=utm_source%3Dgithub_readme%26utm_medium%3Dreferral) · [28s Demo Video](https://www.youtube.com/watch?v=dUhbyYuGqTA) · [Snap Store](https://snapcraft.io/taskly-notes) · [Guide](https://taskly-notes.web.app/guide_taskly.html) · [Privacy](https://taskly-notes.web.app/privacy_taskly.html) · [Account deletion](https://taskly-notes.web.app/delete-account.html)
+[Web app](https://taskly-notes.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.note.taskly&referrer=utm_source%3Dgithub_readme%26utm_medium%3Dreferral) · [Microsoft Store](https://apps.microsoft.com/detail/9NZDLMGF9KPC) · [28s Demo Video](https://www.youtube.com/watch?v=dUhbyYuGqTA) · [Snap Store](https://snapcraft.io/taskly-notes) · [Guide](https://taskly-notes.web.app/guide_taskly.html) · [Privacy](https://taskly-notes.web.app/privacy_taskly.html) · [Account deletion](https://taskly-notes.web.app/delete-account.html)
 
 ## Snap Store installation (Ubuntu, Debian, Fedora, Arch, etc.)
 
@@ -93,7 +94,9 @@ Keep `taskly`, `lib/`, and `data/` together. Requires glibc 2.38+. Install GTK 3
 
 ## Windows 10 / 11 (x64)
 
-Install via the official **Windows Package Manager (WinGet)** listing (`Taskly.Taskly`):
+**Recommended — [Microsoft Store (Taskly Notes)](https://apps.microsoft.com/detail/9NZDLMGF9KPC)** (signed MSIX package, automatic updates, **no SmartScreen warning**).
+
+Or install via the official **Windows Package Manager (WinGet 1.0.46)** listing (`Taskly.Taskly`, PR `#523181` merged):
 
 ```powershell
 winget install Taskly.Taskly
@@ -122,7 +125,7 @@ Because the installer is not code-signed, Windows SmartScreen may show a warning
 
 - **Android & Cross-Platform:** Added 3 ready-to-use inline visual table templates (Weekly Plan, Budget, Checklist) in 10 languages, Android Share Target (`ACTION_SEND` `text/plain` to create tasks directly from any app), improved inline native ad placement in task lists, and privacy-friendly analytics for funnel tracking.
 - **Desktop & Web:** Added a one-time, dismissible Android companion QR prompt after first successful cloud sync (with UTM tracking).
-- **Windows:** Available via WinGet, Scoop (`scoop bucket add taskly https://github.com/mebsoruhavuzu-boop/taskly`), Setup `.exe`, and portable ZIP (with MSVC runtime DLLs 3/3).
+- **Windows:** Live on [Microsoft Store (`9NZDLMGF9KPC`)](https://apps.microsoft.com/detail/9NZDLMGF9KPC) (signed, no SmartScreen warning), WinGet (`microsoft/winget-pkgs#523181` merged), Scoop (`scoop bucket add taskly https://github.com/mebsoruhavuzu-boop/taskly`), Setup `.exe`, and portable ZIP (with MSVC runtime DLLs 3/3).
 - **Linux checksums (1.0.46-2):**
   - `taskly-1.0.46-x86_64.tar.gz`: `554abc58d6a0113764b7444e2ea1ab39c94985def617e2a6a414338fcbded394`
   - `taskly-bin-1.0.46-2-x86_64.pkg.tar.zst`: `dfb0816f6a1232e975d5f8790ef355de1a0422c107931ec7bff2c037fbe38312`
