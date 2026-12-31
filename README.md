@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.note.taskly"><img src="https://img.shields.io/badge/Google_Play-Taskly-green?logo=google-play&style=for-the-badge" alt="Google Play"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.note.taskly&amp;referrer=utm_source%3Dgithub_readme%26utm_medium%3Dreferral"><img src="https://img.shields.io/badge/Google_Play-Taskly-green?logo=google-play&style=for-the-badge" alt="Google Play"></a>
+  <a href="https://www.youtube.com/watch?v=dUhbyYuGqTA"><img src="https://img.shields.io/badge/Demo_Video-28s-red?logo=youtube&style=for-the-badge" alt="28s Demo Video"></a>
   <a href="https://snapcraft.io/taskly-notes"><img src="https://img.shields.io/badge/Snap_Store-taskly--notes-82BEA0?logo=snapcraft&style=for-the-badge" alt="Snap Store"></a>
   <a href="https://github.com/microsoft/winget-pkgs/pull/517468"><img src="https://img.shields.io/badge/WinGet-Taskly.Taskly-0078D4?logo=windows&style=for-the-badge" alt="WinGet"></a>
   <a href="https://taskly-notes.web.app"><img src="https://img.shields.io/badge/Web_App-Live-orange?logo=firebase&style=for-the-badge" alt="Web App"></a>
@@ -37,7 +38,7 @@ Taskly is a Flutter to-do app with 10 languages, with English as the default. Ta
 
 **Current downloads:** [taskly-notes.web.app/downloads.html](https://taskly-notes.web.app/downloads.html)
 
-[Web app](https://taskly-notes.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.note.taskly) · [Snap Store](https://snapcraft.io/taskly-notes) · [Guide](https://taskly-notes.web.app/guide_taskly.html) · [Privacy](https://taskly-notes.web.app/privacy_taskly.html) · [Account deletion](https://taskly-notes.web.app/delete-account.html)
+[Web app](https://taskly-notes.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.note.taskly&referrer=utm_source%3Dgithub_readme%26utm_medium%3Dreferral) · [28s Demo Video](https://www.youtube.com/watch?v=dUhbyYuGqTA) · [Snap Store](https://snapcraft.io/taskly-notes) · [Guide](https://taskly-notes.web.app/guide_taskly.html) · [Privacy](https://taskly-notes.web.app/privacy_taskly.html) · [Account deletion](https://taskly-notes.web.app/delete-account.html)
 
 ## Snap Store installation (Ubuntu, Debian, Fedora, Arch, etc.)
 
